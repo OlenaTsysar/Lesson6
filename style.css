@@ -1,0 +1,20 @@
+/*.inp::placeholder{
+    color: blue; font-size: 18px;
+
+}
+@media (max-widht: 900px) {
+    body {
+        background-color: brown;
+    }
+    h1{
+
+    }
+}*/
+
+.cont{
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+
+    box-shadow: inset;
+}
